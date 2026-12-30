@@ -434,21 +434,21 @@
 
     <label>Tamanho do Bolo <span class="req">*</span></label>
     <div class="cards-grid" id="gridTamanho">
-        <div class="card-option" onclick="selecionarTamanho('100', '10', this)">
+        <div class="card-option" onclick="selecionarTamanho('110', '10', this)">
             <strong>10 Fatias</strong>
-            <span>R$ 100,00</span>
+            <span>R$ 110,00</span>
         </div>
-        <div class="card-option" onclick="selecionarTamanho('130', '18', this)">
+        <div class="card-option" onclick="selecionarTamanho('140', '18', this)">
             <strong>18 Fatias</strong>
-            <span>R$ 130,00</span>
+            <span>R$ 140,00</span>
         </div>
-        <div class="card-option" onclick="selecionarTamanho('160', '28', this)">
+        <div class="card-option" onclick="selecionarTamanho('170', '28', this)">
             <strong>28 Fatias</strong>
-            <span>R$ 160,00</span>
+            <span>R$ 170,00</span>
         </div>
-        <div class="card-option" onclick="selecionarTamanho('200', '40', this)">
+        <div class="card-option" onclick="selecionarTamanho('210', '40', this)">
             <strong>40 Fatias</strong>
-            <span>R$ 200,00</span>
+            <span>R$ 210,00</span>
         </div>
     </div>
     <input type="hidden" id="tamanho" value="">
@@ -636,7 +636,7 @@
         const divRecheio2 = document.getElementById('divRecheio2');
         const labelR1 = document.getElementById('labelRecheio1');
 
-        if (valor === "100") {
+        if (valor === "110") {
             divRecheio2.classList.add('hidden');
             document.getElementById('recheio2').value = "0";
             labelR1.innerHTML = 'Sabor do Recheio <span class="req">*</span>';
